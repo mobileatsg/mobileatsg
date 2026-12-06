@@ -5,7 +5,7 @@ Independent app publisher from Singapore. We build simple, useful apps for iPhon
 Full app list with store links: [mobilesg.org](https://mobilesg.org/)
 
 ## Live apps
-- **Think Buddy**: short thinking nests and a math picnic for kids ([App Store](https://apps.apple.com/sg/app/id6830512263) · [Google Play](https://play.google.com/store/apps/details?id=com.mobilesg.thinkbuddy))
+- **Think Buddy**: short thinking nests and a math picnic for kids
 - **Stock@SG**: SGX watchlist, world indices, commodities, news and price alerts
 - **Board SG**: Singapore bus board with live arrivals and a lock-screen live board
 - **Park & Charge SG**: Singapore parking and EV chargers on a map, with live lots and plug status
