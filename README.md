@@ -22,4 +22,12 @@ Full app list and download links: [mobilesg.org](https://mobilesg.org/)
 ## Coming soon
 Math Buddy Kids and Writing Buddy.
 
-X: [@mobileatsg](https://x.com/mobileatsg) · Contact: mobileatsg@gmail.com
+## Latest videos
+On [YouTube](https://www.youtube.com/@MobileSG.X):
+
+- [Axiom — How to Play: Meet the 15 Verbs of the Number-Walking Puzzle](https://www.youtube.com/watch?v=veKS5_bScn4)
+- [Stock@SG — Watchlist, Price Alerts, Charts & News for the Local Market](https://www.youtube.com/watch?v=lrD_IwSpq_A)
+- [TOTO Match — Check Singapore TOTO and Malaysia Sports Toto tickets from a photo](https://www.youtube.com/watch?v=RZzOEBBY2ZE)
+- [4D Match — Check Singapore and Malaysia 4D slips from a photo](https://www.youtube.com/watch?v=W7ZgxSKc5cI)
+
+X: [@mobileatsg](https://x.com/mobileatsg) · YouTube: [@MobileSG.X](https://www.youtube.com/@MobileSG.X) · Contact: mobileatsg@gmail.com
