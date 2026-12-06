@@ -1,8 +1,8 @@
 # Mobile@SG
 
-Independent app publisher from Singapore. We build simple, useful apps for iPhone and Android: puzzles, learning, utilities and market tools.
+Independent app publisher. We build simple, useful apps for iPhone and Android: puzzles, learning, utilities and market tools.
 
-Full app list with store links: [mobilesg.org](https://mobilesg.org/)
+Full app list and download links: [mobilesg.org](https://mobilesg.org/)
 
 ## Live apps
 - **Think Buddy**: short thinking nests and a math picnic for kids
@@ -15,8 +15,11 @@ Full app list with store links: [mobilesg.org](https://mobilesg.org/)
 - **Pixel Color**: cute colour-by-number
 - **Painted Pair**: spot the difference between two paintings
 - **Smart Alarm No Ads**: local-first, reliable alarms with no ads (iOS)
+- **Axiom**: number-path puzzle with chapters and a weekly challenge ranking
+- **Rain Pause**: a quiet rainy window for a short offline pause, with no ads
+- **Parking Escape**: 6×6 sliding-car puzzle with a garage of cars and a weekly challenge
 
 ## Coming soon
-Math Buddy Kids, Writing Buddy, Axiom, Parking Escape and Rain Pause.
+Math Buddy Kids and Writing Buddy.
 
 X: [@mobileatsg](https://x.com/mobileatsg) · Contact: mobileatsg@gmail.com
