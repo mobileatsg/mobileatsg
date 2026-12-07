@@ -21,7 +21,7 @@
   <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.youtube.com/watch?v=f6liUVieSI4">
-        <img src="https://i.ytimg.com/vi/f6liUVieSI4/mqdefault.jpg" alt="Pixel Color — How to Play" width="100%">
+        <img src="https://i.ytimg.com/vi/f6liUVieSI4/maxresdefault.jpg" alt="Pixel Color — How to Play" width="100%">
       </a>
       <br><br>
       <b><a href="https://mobilesg.org/apps/pixelcolor/">Pixel Color</a></b><br>
@@ -32,7 +32,7 @@
     </td>
     <td width="33.3%" valign="top">
       <a href="https://www.youtube.com/watch?v=ZdCLJeWULKQ">
-        <img src="https://i.ytimg.com/vi/ZdCLJeWULKQ/mqdefault.jpg" alt="Think Buddy video demo" width="100%">
+        <img src="https://i.ytimg.com/vi/ZdCLJeWULKQ/maxresdefault.jpg" alt="Think Buddy video demo" width="100%">
       </a>
       <br><br>
       <b><a href="https://mobilesg.org/apps/thinkbuddy/">Think Buddy</a></b><br>
@@ -43,7 +43,7 @@
     </td>
     <td width="33.3%" valign="top">
       <a href="https://www.youtube.com/watch?v=veKS5_bScn4">
-        <img src="https://i.ytimg.com/vi/veKS5_bScn4/mqdefault.jpg" alt="Axiom — How to Play" width="100%">
+        <img src="https://i.ytimg.com/vi/veKS5_bScn4/maxresdefault.jpg" alt="Axiom — How to Play" width="100%">
       </a>
       <br><br>
       <b><a href="https://mobilesg.org/apps/axiom/">Axiom</a></b><br>
@@ -56,7 +56,7 @@
   <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.youtube.com/watch?v=lrD_IwSpq_A">
-        <img src="https://i.ytimg.com/vi/lrD_IwSpq_A/mqdefault.jpg" alt="Stock@SG video demo" width="100%">
+        <img src="https://i.ytimg.com/vi/lrD_IwSpq_A/maxresdefault.jpg" alt="Stock@SG video demo" width="100%">
       </a>
       <br><br>
       <b><a href="https://mobilesg.org/apps/stocksg/">Stock@SG</a></b><br>
@@ -67,7 +67,7 @@
     </td>
     <td width="33.3%" valign="top">
       <a href="https://www.youtube.com/watch?v=RZzOEBBY2ZE">
-        <img src="https://i.ytimg.com/vi/RZzOEBBY2ZE/mqdefault.jpg" alt="TOTO Match video demo" width="100%">
+        <img src="https://i.ytimg.com/vi/RZzOEBBY2ZE/maxresdefault.jpg" alt="TOTO Match video demo" width="100%">
       </a>
       <br><br>
       <b><a href="https://mobilesg.org/apps/totomatch/">TOTO Match</a></b><br>
@@ -78,7 +78,7 @@
     </td>
     <td width="33.3%" valign="top">
       <a href="https://www.youtube.com/watch?v=W7ZgxSKc5cI">
-        <img src="https://i.ytimg.com/vi/W7ZgxSKc5cI/mqdefault.jpg" alt="4D Match video demo" width="100%">
+        <img src="https://i.ytimg.com/vi/W7ZgxSKc5cI/maxresdefault.jpg" alt="4D Match video demo" width="100%">
       </a>
       <br><br>
       <b><a href="https://mobilesg.org/apps/fourdmatch/">4D Match</a></b><br>
@@ -91,13 +91,24 @@
   <tr>
     <td width="33.3%" valign="top">
       <a href="https://www.youtube.com/watch?v=ZYmN2RJwnvk">
-        <img src="https://i.ytimg.com/vi/ZYmN2RJwnvk/mqdefault.jpg" alt="How to Play Painted Pair: Find the Differences" width="100%">
+        <img src="https://i.ytimg.com/vi/ZYmN2RJwnvk/maxresdefault.jpg" alt="How to Play Painted Pair: Find the Differences" width="100%">
       </a>
       <br><br>
       <b><a href="https://mobilesg.org/apps/paintedpair/">Painted Pair</a></b><br>
       <sub>Spot the difference between two paintings.</sub><br><br>
       <a href="https://www.youtube.com/watch?v=ZYmN2RJwnvk">
         <img src="https://img.shields.io/badge/Watch_Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch Painted Pair demo">
+      </a>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.youtube.com/watch?v=T3_tCuUZ3Hc">
+        <img src="https://i.ytimg.com/vi/T3_tCuUZ3Hc/maxresdefault.jpg" alt="Parking Escape video demo" width="100%">
+      </a>
+      <br><br>
+      <b><a href="https://mobilesg.org/apps/parkingescape/">Parking Escape</a></b><br>
+      <sub>Slide the cars and clear the exit. Campaign boards, a garage of cars, and a weekly challenge.</sub><br><br>
+      <a href="https://www.youtube.com/watch?v=T3_tCuUZ3Hc">
+        <img src="https://img.shields.io/badge/Watch_Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch Parking Escape demo">
       </a>
     </td>
   </tr>
@@ -130,11 +141,6 @@
       <a href="https://mobilesg.org/apps/rainpause/"><img src="assets/logos/rainpause.png" alt="Rain Pause" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/rainpause/">Rain Pause</a></b><br>
       <sub>A quiet rainy window for a short offline pause, with no ads.</sub>
-    </td>
-    <td width="33.3%" valign="top">
-      <a href="https://mobilesg.org/apps/parkingescape/"><img src="assets/logos/parkingescape.png" alt="Parking Escape" width="52" height="52"></a><br>
-      <b><a href="https://mobilesg.org/apps/parkingescape/">Parking Escape</a></b><br>
-      <sub>6×6 sliding-car puzzle with a garage of cars and a weekly challenge.</sub>
     </td>
     <td width="33.3%" valign="top">
       <a href="https://mobilesg.org/apps/sudoku/"><img src="assets/logos/sudoku.png" alt="Sudoku Mix" width="52" height="52"></a><br>
