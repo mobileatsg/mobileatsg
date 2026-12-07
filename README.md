@@ -8,7 +8,7 @@
 
 [![Website](https://img.shields.io/badge/mobilesg.org-0A84FF?style=for-the-badge&logo=safari&logoColor=white)](https://mobilesg.org/)
 [![YouTube](https://img.shields.io/badge/YouTube-@MobileSG.X-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MobileSG.X)
-[![X](https://img.shields.io/badge/X-@mobileatsg-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/mobileatsg)
+[![X](https://img.shields.io/badge/-@mobileatsg-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/mobileatsg)
 [![Email](https://img.shields.io/badge/Contact-mobileatsg@gmail.com-475569?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mobileatsg@gmail.com)
 
 </div>
