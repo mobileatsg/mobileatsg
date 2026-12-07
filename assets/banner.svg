@@ -1,0 +1,71 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111C33"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 40) rotate(25) scale(300 180)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(780 190) rotate(-20) scale(320 180)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="iconGrad" x1="0" y1="0" x2="88" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#94A3B8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="898" height="218" rx="18" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="218" rx="18" fill="url(#glow1)"/>
+  <rect x="1" y="1" width="898" height="218" rx="18" fill="url(#glow2)"/>
+
+  <!-- Subtle dot pattern on right -->
+  <g fill="#94A3B8" fill-opacity="0.12">
+    <circle cx="740" cy="46" r="2"/><circle cx="764" cy="46" r="2"/><circle cx="788" cy="46" r="2"/><circle cx="812" cy="46" r="2"/><circle cx="836" cy="46" r="2"/>
+    <circle cx="740" cy="70" r="2"/><circle cx="764" cy="70" r="2"/><circle cx="788" cy="70" r="2"/><circle cx="812" cy="70" r="2"/><circle cx="836" cy="70" r="2"/>
+    <circle cx="740" cy="94" r="2"/><circle cx="764" cy="94" r="2"/><circle cx="788" cy="94" r="2"/><circle cx="812" cy="94" r="2"/><circle cx="836" cy="94" r="2"/>
+    <circle cx="740" cy="118" r="2"/><circle cx="764" cy="118" r="2"/><circle cx="788" cy="118" r="2"/><circle cx="812" cy="118" r="2"/><circle cx="836" cy="118" r="2"/>
+  </g>
+
+  <!-- Minimalist App Grid Mark -->
+  <g transform="translate(56, 66)">
+    <rect width="88" height="88" rx="22" fill="url(#iconGrad)"/>
+    <rect x="18" y="18" width="22" height="22" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+    <rect x="48" y="18" width="22" height="22" rx="6" fill="#FFFFFF" fill-opacity="0.65"/>
+    <rect x="18" y="48" width="22" height="22" rx="6" fill="#FFFFFF" fill-opacity="0.65"/>
+    <circle cx="59" cy="59" r="11" fill="#FFFFFF" fill-opacity="0.95"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <text x="172" y="102" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">
+    Mobile@SG
+  </text>
+  <text x="172" y="132" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">
+    Independent app studio building simple, useful apps for iPhone &amp; Android
+  </text>
+
+  <!-- Category Pills -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+    <rect x="172" y="152" width="84" height="26" rx="13" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="214" y="169" fill="#38BDF8" text-anchor="middle">Markets</text>
+
+    <rect x="266" y="152" width="84" height="26" rx="13" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="308" y="169" fill="#A78BFA" text-anchor="middle">Utilities</text>
+
+    <rect x="360" y="152" width="84" height="26" rx="13" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="402" y="169" fill="#34D399" text-anchor="middle">Puzzles</text>
+
+    <rect x="454" y="152" width="90" height="26" rx="13" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="499" y="169" fill="#FBBF24" text-anchor="middle">Learning</text>
+  </g>
+</svg>
