@@ -15,38 +15,51 @@
 
 <br>
 
-## Markets & Utilities
+## Featured Apps
 
 <table>
   <tr>
-    <td width="33.3%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://www.youtube.com/watch?v=lrD_IwSpq_A">
         <img src="https://i.ytimg.com/vi/lrD_IwSpq_A/mqdefault.jpg" alt="Stock@SG video demo" width="100%">
       </a>
       <br><br>
-      <b><a href="https://mobilesg.org/apps/stocksg/">Stock@SG</a></b><br>
+      <b><a href="https://mobilesg.org/apps/stocksg/">Stock@SG</a></b> <code>Markets</code><br>
       <sub>SGX watchlist, world indices, commodities, news and price alerts.</sub><br><br>
       <a href="https://www.youtube.com/watch?v=lrD_IwSpq_A">
         <img src="https://img.shields.io/badge/Watch_Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch Stock@SG demo">
       </a>
     </td>
-    <td width="33.3%" valign="top">
+    <td width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=veKS5_bScn4">
+        <img src="https://i.ytimg.com/vi/veKS5_bScn4/mqdefault.jpg" alt="Axiom — How to Play" width="100%">
+      </a>
+      <br><br>
+      <b><a href="https://mobilesg.org/apps/axiom/">Axiom</a></b> <code>Puzzle</code><br>
+      <sub>Number-path puzzle with chapters, 15 verbs, and a weekly challenge ranking.</sub><br><br>
+      <a href="https://www.youtube.com/watch?v=veKS5_bScn4">
+        <img src="https://img.shields.io/badge/How_to_Play-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch Axiom How to Play">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://www.youtube.com/watch?v=RZzOEBBY2ZE">
         <img src="https://i.ytimg.com/vi/RZzOEBBY2ZE/mqdefault.jpg" alt="TOTO Match video demo" width="100%">
       </a>
       <br><br>
-      <b><a href="https://mobilesg.org/apps/totomatch/">TOTO Match</a></b><br>
+      <b><a href="https://mobilesg.org/apps/totomatch/">TOTO Match</a></b> <code>Utility</code><br>
       <sub>Scan Singapore Pools TOTO tickets from a photo and match official draws.</sub><br><br>
       <a href="https://www.youtube.com/watch?v=RZzOEBBY2ZE">
         <img src="https://img.shields.io/badge/Watch_Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch TOTO Match demo">
       </a>
     </td>
-    <td width="33.3%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://www.youtube.com/watch?v=W7ZgxSKc5cI">
         <img src="https://i.ytimg.com/vi/W7ZgxSKc5cI/mqdefault.jpg" alt="4D Match video demo" width="100%">
       </a>
       <br><br>
-      <b><a href="https://mobilesg.org/apps/fourdmatch/">4D Match</a></b><br>
+      <b><a href="https://mobilesg.org/apps/fourdmatch/">4D Match</a></b> <code>Utility</code><br>
       <sub>Scan Singapore and Malaysia 4D slips from a photo and match official draws.</sub><br><br>
       <a href="https://www.youtube.com/watch?v=W7ZgxSKc5cI">
         <img src="https://img.shields.io/badge/Watch_Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch 4D Match demo">
@@ -54,6 +67,10 @@
     </td>
   </tr>
 </table>
+
+<br>
+
+## Utilities & Everyday
 
 <table>
   <tr>
@@ -88,23 +105,6 @@
 
 <table>
   <tr>
-    <td width="42%" valign="middle">
-      <a href="https://www.youtube.com/watch?v=veKS5_bScn4">
-        <img src="https://i.ytimg.com/vi/veKS5_bScn4/mqdefault.jpg" alt="Axiom — How to Play" width="100%">
-      </a>
-    </td>
-    <td width="58%" valign="middle">
-      <b><a href="https://mobilesg.org/apps/axiom/">Axiom</a></b> <code>Weekly Challenge</code><br>
-      <sub>Number-path puzzle with handcrafted chapters, 15 verbs to master, and a weekly challenge ranking.</sub><br><br>
-      <a href="https://www.youtube.com/watch?v=veKS5_bScn4">
-        <img src="https://img.shields.io/badge/How_to_Play-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch Axiom How to Play">
-      </a>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://mobilesg.org/apps/parkingescape/"><img src="assets/logos/parkingescape.png" alt="Parking Escape" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/parkingescape/">Parking Escape</a></b> <code>Weekly Challenge</code><br>
@@ -136,19 +136,15 @@
 
 <table>
   <tr>
-    <td width="33.3%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://mobilesg.org/apps/thinkbuddy/"><img src="assets/logos/thinkbuddy.png" alt="Think Buddy" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/thinkbuddy/">Think Buddy</a></b> <code>Live</code><br>
       <sub>Short thinking nests and a math picnic for kids.</sub>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://mobilesg.org/apps/mathbuddy/"><img src="assets/logos/mathbuddy.png" alt="Math Buddy Kids" width="52" height="52"></a><br>
-      <b><a href="https://mobilesg.org/apps/mathbuddy/">Math Buddy Kids</a></b> <code>Coming Soon</code><br>
-      <sub>In development.</sub>
-    </td>
-    <td width="33.3%" valign="top">
+    <td width="50%" valign="top">
+      <a href="https://mobilesg.org/apps/mathbuddy/"><img src="assets/logos/mathbuddy.png" alt="Math Buddy Kids" width="52" height="52"></a>
       <a href="https://mobilesg.org/apps/writingbuddy/"><img src="assets/logos/writingbuddy.png" alt="Writing Buddy" width="52" height="52"></a><br>
-      <b><a href="https://mobilesg.org/apps/writingbuddy/">Writing Buddy</a></b> <code>Coming Soon</code><br>
+      <b><a href="https://mobilesg.org/apps/mathbuddy/">Math Buddy Kids</a> &amp; <a href="https://mobilesg.org/apps/writingbuddy/">Writing Buddy</a></b> <code>Coming Soon</code><br>
       <sub>In development.</sub>
     </td>
   </tr>
