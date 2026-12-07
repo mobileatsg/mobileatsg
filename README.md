@@ -88,6 +88,19 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.youtube.com/watch?v=ZYmN2RJwnvk">
+        <img src="https://i.ytimg.com/vi/ZYmN2RJwnvk/mqdefault.jpg" alt="How to Play Painted Pair: Find the Differences" width="100%">
+      </a>
+      <br><br>
+      <b><a href="https://mobilesg.org/apps/paintedpair/">Painted Pair</a></b><br>
+      <sub>Spot the difference between two paintings.</sub><br><br>
+      <a href="https://www.youtube.com/watch?v=ZYmN2RJwnvk">
+        <img src="https://img.shields.io/badge/Watch_Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch Painted Pair demo">
+      </a>
+    </td>
+  </tr>
 </table>
 
 <br>
@@ -130,11 +143,6 @@
     </td>
   </tr>
   <tr>
-    <td width="33.3%" valign="top">
-      <a href="https://mobilesg.org/apps/paintedpair/"><img src="assets/logos/paintedpair.png" alt="Painted Pair" width="52" height="52"></a><br>
-      <b><a href="https://mobilesg.org/apps/paintedpair/">Painted Pair</a></b><br>
-      <sub>Spot the difference between two paintings.</sub>
-    </td>
     <td width="33.3%" valign="top">
       <a href="https://mobilesg.org/apps/mathbuddy/"><img src="assets/logos/mathbuddy.png" alt="Math Buddy Kids" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/mathbuddy/">Math Buddy Kids</a></b> <code>Coming Soon</code><br>
