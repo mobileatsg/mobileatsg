@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://mobilesg.org/">
-  <img src="assets/banner.svg" alt="Mobile@SG — Independent app studio for iPhone and Android" width="100%">
+  <img src="assets/banner.png" alt="Mobile@SG — Independent app studio for iPhone and Android" width="100%">
 </a>
 
 <br><br>
@@ -24,7 +24,6 @@
         <img src="https://i.ytimg.com/vi/lrD_IwSpq_A/mqdefault.jpg" alt="Stock@SG video demo" width="100%">
       </a>
       <br><br>
-      <a href="https://mobilesg.org/apps/stocksg/"><img src="assets/logos/stocksg.png" alt="Stock@SG" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/stocksg/">Stock@SG</a></b><br>
       <sub>SGX watchlist, world indices, commodities, news and price alerts.</sub><br><br>
       <a href="https://www.youtube.com/watch?v=lrD_IwSpq_A">
@@ -36,7 +35,6 @@
         <img src="https://i.ytimg.com/vi/RZzOEBBY2ZE/mqdefault.jpg" alt="TOTO Match video demo" width="100%">
       </a>
       <br><br>
-      <a href="https://mobilesg.org/apps/totomatch/"><img src="assets/logos/totomatch.png" alt="TOTO Match" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/totomatch/">TOTO Match</a></b><br>
       <sub>Scan Singapore Pools TOTO tickets from a photo and match official draws.</sub><br><br>
       <a href="https://www.youtube.com/watch?v=RZzOEBBY2ZE">
@@ -48,7 +46,6 @@
         <img src="https://i.ytimg.com/vi/W7ZgxSKc5cI/mqdefault.jpg" alt="4D Match video demo" width="100%">
       </a>
       <br><br>
-      <a href="https://mobilesg.org/apps/fourdmatch/"><img src="assets/logos/fourdmatch.png" alt="4D Match" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/fourdmatch/">4D Match</a></b><br>
       <sub>Scan Singapore and Malaysia 4D slips from a photo and match official draws.</sub><br><br>
       <a href="https://www.youtube.com/watch?v=W7ZgxSKc5cI">
@@ -97,7 +94,6 @@
       </a>
     </td>
     <td width="58%" valign="middle">
-      <a href="https://mobilesg.org/apps/axiom/"><img src="assets/logos/axiom.png" alt="Axiom" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/axiom/">Axiom</a></b> <code>Weekly Challenge</code><br>
       <sub>Number-path puzzle with handcrafted chapters, 15 verbs to master, and a weekly challenge ranking.</sub><br><br>
       <a href="https://www.youtube.com/watch?v=veKS5_bScn4">
