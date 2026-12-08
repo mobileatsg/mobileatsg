@@ -111,6 +111,17 @@
         <img src="https://img.shields.io/badge/Watch_Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch Parking Escape demo">
       </a>
     </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.youtube.com/watch?v=ABs1qY1mZOE">
+        <img src="https://i.ytimg.com/vi/ABs1qY1mZOE/maxresdefault.jpg" alt="Board SG video demo" width="100%">
+      </a>
+      <br><br>
+      <b><a href="https://mobilesg.org/apps/commutesg/">Board SG</a></b><br>
+      <sub>Singapore bus board with live arrivals, route incidents, and a lock-screen Live board.</sub><br><br>
+      <a href="https://www.youtube.com/watch?v=ABs1qY1mZOE">
+        <img src="https://img.shields.io/badge/Watch_Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch Board SG demo">
+      </a>
+    </td>
   </tr>
 </table>
 
@@ -120,11 +131,6 @@
 
 <table>
   <tr>
-    <td width="33.3%" valign="top">
-      <a href="https://mobilesg.org/apps/commutesg/"><img src="assets/logos/commutesg.png" alt="Board SG" width="52" height="52"></a><br>
-      <b><a href="https://mobilesg.org/apps/commutesg/">Board SG</a></b><br>
-      <sub>Singapore bus board with live arrivals and a lock-screen live board.</sub>
-    </td>
     <td width="33.3%" valign="top">
       <a href="https://mobilesg.org/apps/parksg/"><img src="assets/logos/parksg.png" alt="Park &amp; Charge SG" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/parksg/">Park &amp; Charge SG</a></b><br>
