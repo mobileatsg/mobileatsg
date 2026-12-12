@@ -123,6 +123,19 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.youtube.com/watch?v=lvy_wa8y0PU">
+        <img src="https://i.ytimg.com/vi/lvy_wa8y0PU/maxresdefault.jpg" alt="Park &amp; Charge SG video demo" width="100%">
+      </a>
+      <br><br>
+      <b><a href="https://mobilesg.org/apps/parksg/">Park &amp; Charge SG</a></b><br>
+      <sub>Singapore parking and EV chargers on a map, with live lots and plug status.</sub><br><br>
+      <a href="https://www.youtube.com/watch?v=lvy_wa8y0PU">
+        <img src="https://img.shields.io/badge/Watch_Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch Park &amp; Charge SG demo">
+      </a>
+    </td>
+  </tr>
 </table>
 
 <br>
@@ -132,22 +145,17 @@
 <table>
   <tr>
     <td width="33.3%" valign="top">
-      <a href="https://mobilesg.org/apps/parksg/"><img src="assets/logos/parksg.png" alt="Park &amp; Charge SG" width="52" height="52"></a><br>
-      <b><a href="https://mobilesg.org/apps/parksg/">Park &amp; Charge SG</a></b><br>
-      <sub>Singapore parking and EV chargers on a map, with live lots and plug status.</sub>
-    </td>
-    <td width="33.3%" valign="top">
       <a href="https://mobilesg.org/apps/smartalarm/"><img src="assets/logos/smartalarm.png" alt="Smart Alarm No Ads" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/smartalarm/">Smart Alarm No Ads</a></b><br>
       <sub>Local-first, reliable alarms with no ads (iOS).</sub>
     </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://mobilesg.org/apps/rainpause/"><img src="assets/logos/rainpause.png" alt="Rain Pause" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/rainpause/">Rain Pause</a></b><br>
       <sub>A quiet rainy window for a short offline pause, with no ads.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="33.3%" valign="top">
       <a href="https://mobilesg.org/apps/sudoku/"><img src="assets/logos/sudoku.png" alt="Sudoku Mix" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/sudoku/">Sudoku Mix</a></b><br>
