@@ -135,6 +135,17 @@
         <img src="https://img.shields.io/badge/Watch_Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch Park &amp; Charge SG demo">
       </a>
     </td>
+    <td width="33.3%" valign="top">
+      <a href="https://www.youtube.com/watch?v=g31IGeUMrVk">
+        <img src="https://i.ytimg.com/vi/g31IGeUMrVk/maxresdefault.jpg" alt="Rain Pause video demo" width="100%">
+      </a>
+      <br><br>
+      <b><a href="https://mobilesg.org/apps/rainpause/">Rain Pause</a></b><br>
+      <sub>A quiet rainy window for a short offline pause, with no ads.</sub><br><br>
+      <a href="https://www.youtube.com/watch?v=g31IGeUMrVk">
+        <img src="https://img.shields.io/badge/Watch_Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch Rain Pause demo">
+      </a>
+    </td>
   </tr>
 </table>
 
@@ -149,13 +160,6 @@
       <b><a href="https://mobilesg.org/apps/smartalarm/">Smart Alarm No Ads</a></b><br>
       <sub>Local-first, reliable alarms with no ads (iOS).</sub>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://mobilesg.org/apps/rainpause/"><img src="assets/logos/rainpause.png" alt="Rain Pause" width="52" height="52"></a><br>
-      <b><a href="https://mobilesg.org/apps/rainpause/">Rain Pause</a></b><br>
-      <sub>A quiet rainy window for a short offline pause, with no ads.</sub>
-    </td>
-  </tr>
-  <tr>
     <td width="33.3%" valign="top">
       <a href="https://mobilesg.org/apps/sudoku/"><img src="assets/logos/sudoku.png" alt="Sudoku Mix" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/sudoku/">Sudoku Mix</a></b><br>
