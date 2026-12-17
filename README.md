@@ -158,6 +158,19 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="https://www.youtube.com/watch?v=bzL7x4FUqWM">
+        <img src="https://i.ytimg.com/vi/bzL7x4FUqWM/maxresdefault.jpg" alt="Sudoku Mix video demo" width="100%">
+      </a>
+      <br><br>
+      <b><a href="https://mobilesg.org/apps/sudoku/">Sudoku Mix</a></b><br>
+      <sub>Colourful Sudoku: numbers, ABC, symbols, and mix on 4×4, 9×9, and 16×16.</sub><br><br>
+      <a href="https://www.youtube.com/watch?v=bzL7x4FUqWM">
+        <img src="https://img.shields.io/badge/Watch_Demo-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch Sudoku Mix demo">
+      </a>
+    </td>
+  </tr>
 </table>
 
 <br>
@@ -166,11 +179,6 @@
 
 <table>
   <tr>
-    <td width="33.3%" valign="top">
-      <a href="https://mobilesg.org/apps/sudoku/"><img src="assets/logos/sudoku.png" alt="Sudoku Mix" width="52" height="52"></a><br>
-      <b><a href="https://mobilesg.org/apps/sudoku/">Sudoku Mix</a></b><br>
-      <sub>Colourful Sudoku: numbers, ABC, symbols, and mix on 4×4, 9×9, and 16×16.</sub>
-    </td>
     <td width="33.3%" valign="top">
       <a href="https://mobilesg.org/apps/mathbuddy/"><img src="assets/logos/mathbuddy.png" alt="Math Buddy Kids" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/mathbuddy/">Math Buddy Kids</a></b> <code>Coming Soon</code><br>
