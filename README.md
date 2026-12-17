@@ -169,7 +169,7 @@
     <td width="33.3%" valign="top">
       <a href="https://mobilesg.org/apps/sudoku/"><img src="assets/logos/sudoku.png" alt="Sudoku Mix" width="52" height="52"></a><br>
       <b><a href="https://mobilesg.org/apps/sudoku/">Sudoku Mix</a></b><br>
-      <sub>Colourful Sudoku with number, ABC, symbol and mix modes.</sub>
+      <sub>Colourful Sudoku: numbers, ABC, symbols, and mix on 4×4, 9×9, and 16×16.</sub>
     </td>
     <td width="33.3%" valign="top">
       <a href="https://mobilesg.org/apps/mathbuddy/"><img src="assets/logos/mathbuddy.png" alt="Math Buddy Kids" width="52" height="52"></a><br>
